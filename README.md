@@ -2,6 +2,8 @@
 
 A Claude Code skill that removes signs of AI-generated writing from text, making it sound more natural and human.
 
+**🇧🇷 [Versão em Português Brasileiro (Brazilian Portuguese version)](README-pt-BR.md)**
+
 ## Installation
 
 ### Recommended (clone directly into Claude Code skills directory)
